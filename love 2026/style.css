@@ -1,0 +1,47 @@
+
+/* الخلفية العامة */
+body.bg {
+  background: linear-gradient(#2b001f, #5a0033); /* لون غامق تدريجي */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Arial', sans-serif;
+  color: white;
+  margin: 0;
+}
+
+/* الكارت الأبيض */
+.card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 25px;
+  width: 350px;
+  text-align: center;
+  color: #8b0000; /* لون النص داخل الكارت */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* خانة الباسورد والزرار */
+input, button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 20px;
+  border: none;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+/* لون الزرار */
+button {
+  background: #ff3366;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff6699;
+}

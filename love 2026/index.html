@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+<title>Christmas 2026</title>
+</head>
+
+<body class="bg">
+
+<div class="card">
+  <h2>2026 🎄</h2>
+  <p>ادخل الباسورد</p>
+  <input type="password" id="pass" placeholder="Password">
+  <br><br>
+  <button onclick="check()">🔓 Unlock</button>
+</div>
+
+<script>
+function check(){
+  if(document.getElementById("pass").value === "0911"){
+    window.location = "memories.html";
+  } else {
+    alert("الباسورد غلط 😢");
+  }
+}
+</script>
+
+</body>
+</html>
